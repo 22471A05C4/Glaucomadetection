@@ -1,0 +1,97 @@
+/* General Page Layout */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Sidebar */
+.bg-light {
+  border-right: 1px solid #ddd;
+}
+
+.bg-light h4 {
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.navbar-nav .nav-link {
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link.active {
+  color: #17c1e8 !important;
+  font-weight: bold;
+}
+
+/* Headings */
+h2, h4 {
+  font-weight: 600;
+}
+
+/* Card Styling */
+.card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.card-text {
+  color: #555;
+}
+
+/* Buttons */
+.btn {
+  font-weight: 500;
+  padding: 10px 20px;
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+  opacity: 0.9;
+}
+
+/* Form Inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="file"],
+textarea {
+  border-radius: 6px;
+  box-shadow: none !important;
+}
+
+/* Responsive Images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Section Padding */
+.container {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+input.form-control:focus {
+  box-shadow: 0 0 5px rgba(50, 150, 255, 0.7);
+  border-color: #007bff;
+}
+
+button:focus {
+  box-shadow: none;
+}
+

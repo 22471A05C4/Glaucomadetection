@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Signup - Glaucoma Detector</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body class="d-flex justify-content-center align-items-center vh-100 bg-light">
+
+  <div class="card shadow-lg p-4" style="width: 400px;">
+    <h3 class="text-center text-primary mb-3"><i class="fas fa-user-plus"></i> Create Account</h3>
+    <form id="signupForm">
+      <div class="mb-3">
+        <label class="form-label"><i class="fas fa-user"></i> Full Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Your Name" required />
+      </div>
+      <div class="mb-3">
+        <label class="form-label"><i class="fas fa-envelope"></i> Email</label>
+        <input type="email" class="form-control" id="email" placeholder="Email Address" required />
+      </div>
+      <div class="mb-3">
+        <label class="form-label"><i class="fas fa-lock"></i> Password</label>
+        <input type="password" class="form-control" id="password" placeholder="Minimum 6 characters" required />
+      </div>
+      <button type="submit" class="btn btn-success w-100"><i class="fas fa-user-plus"></i> Signup</button>
+      <div class="text-center mt-3">
+        <small>Already have an account? <a href="login.html">Login</a></small>
+      </div>
+    </form>
+  </div>
+
+  <script src="script/script.js"></script>
+</body>
+</html>
